@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://backtonoir.my.id"><img src="https://img.shields.io/badge/Portofolio-0a0a0a?style=for-the-badge&logo=googlechrome&logoColor=f2f2f0" alt="Portofolio" /></a>
-  <a href="mailto:email@contoh.com"><img src="https://img.shields.io/badge/Email-0a0a0a?style=for-the-badge&logo=gmail&logoColor=f2f2f0" alt="Email" /></a>
+  <a href="bringbacktonoir@gmail.com"><img src="https://img.shields.io/badge/Email-0a0a0a?style=for-the-badge&logo=gmail&logoColor=f2f2f0" alt="Email" /></a>
   <img src="https://img.shields.io/badge/Status-Terbuka_untuk_freelance-f2f2f0?style=for-the-badge&labelColor=0a0a0a" alt="Status" />
 </p>
 
