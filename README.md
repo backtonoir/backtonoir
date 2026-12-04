@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://backtonoir.my.id"><img src="https://img.shields.io/badge/Portofolio-0a0a0a?style=for-the-badge&logo=googlechrome&logoColor=f2f2f0" alt="Portofolio" /></a>
-  <a href="bringbacktonoir@gmail.com"><img src="https://img.shields.io/badge/Email-0a0a0a?style=for-the-badge&logo=gmail&logoColor=f2f2f0" alt="Email" /></a>
+  <a href="mailto:bringbacktonoir@gmail.com"><img src="https://img.shields.io/badge/Email-0a0a0a?style=for-the-badge&logo=gmail&logoColor=f2f2f0" alt="Email" /></a>
   <img src="https://img.shields.io/badge/Status-Terbuka_untuk_freelance-f2f2f0?style=for-the-badge&labelColor=0a0a0a" alt="Status" />
 </p>
 
@@ -33,6 +33,7 @@ Saya suka hal yang sederhana, cepat, dan mudah dirawat, dan selalu mulai dari ma
  2026    VPNOIR CLOUD              TOOLS     ON TIME
  2026    GTPLAY DISCORD BOT        BOT       ON TIME
  2026    GTPS CLOUD API            SERVER    ON TIME
+ 2026    KARTU MANDARIN            WEB       LIVE
 ```
 
 ### `02` Proyek
@@ -45,6 +46,7 @@ Saya suka hal yang sederhana, cepat, dan mudah dirawat, dan selalu mulai dari ma
 | 04 | **NoirFire** | Situs unduhan file ala MediaFire, penyimpanan lokal atau Cloudflare R2. | Next.js · Prisma · R2 |
 | 05 | **GTPLAY Discord Bot** | Bot komunitas: pengumuman, level, auto role, anti-link, tiket, notifikasi YouTube/Twitch. | Node.js · Discord.js |
 | 06 | **GTPS Cloud API** | Integrasi API untuk server GTPLAY di GTPS Cloud. | API · Lua |
+| 07 | **[Kartu Mandarin](https://card.backtonoir.my.id)** | Aplikasi flashcard Mandarin dengan login Google dan pengulangan berjeda (SRS). | Web · Dokploy |
 
 > Kode proyek bersifat tertutup. Demo bisa ditunjukkan saat wawancara atau diskusi proyek.
 
